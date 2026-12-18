@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: casa-do-terror
+    runtime: node
+    buildCommand: cat game.zip.part* > game.zip && mkdir -p deploy && unzip -q game.zip -d deploy && cd deploy/casa-do-terror && npm install
+    startCommand: cd deploy/casa-do-terror && npm start
